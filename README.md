@@ -1,5 +1,5 @@
 # get_dist_info
-![coverage](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffcasalen%2Fget_dist_info%2Frefs%2Fheads%2Fmain%2Fcoverage_state.json&query=%24.totals.percent_covered_display&label=coverage
+![coverage](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffcasalen%2Fget_dist_info%2Frefs%2Fheads%2Fmain%2Fcoverage_state.json&query=%24.totals.percent_covered_display&label=coverage&suffix=%25
 )
 ![versions](https://img.shields.io/badge/python-3.11+-blue)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
