@@ -1,13 +1,13 @@
 {
     "meta": {
         "format": 3,
-        "version": "7.13.1",
-        "timestamp": "2026-06-09T11:48:01.432393",
+        "version": "7.14.1",
+        "timestamp": "2026-12-10T21:46:46.322139",
         "branch_coverage": false,
         "show_contexts": false
     },
     "files": {
-        "src\\get_dist_info\\__init__.py": {
+        "src/get_dist_info/__init__.py": {
             "executed_lines": [
                 1,
                 3
@@ -67,7 +67,7 @@
                 }
             }
         },
-        "src\\get_dist_info\\main.py": {
+        "src/get_dist_info/main.py": {
             "executed_lines": [
                 1,
                 2,

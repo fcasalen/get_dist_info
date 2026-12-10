@@ -7,7 +7,7 @@ name = "get_dist_info"
 description = "Script to get the distribution information of Python packages."
 license = "LICENSE"
 readme = "README.md"
-keywords = ["python", "package", "distribution", "automation"]
+keywords = ["python", "package", "distribution", "automation", "script"]
 authors = [
     { name = "Fernando Casale Neto", email = "fcasalen@gmail.com" }
 ]
