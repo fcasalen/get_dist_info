@@ -1,5 +1,6 @@
 # get_dist_info
-[![coverage](https://img.shields.io/badge/coverage-100%-green)](./coverage_state.json)
+![coverage](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffcasalen%2Fget_dist_info%2Frefs%2Fheads%2Fmain%2Fcoverage_state.json&query=%24.totals.percent_covered_display&label=coverage
+)
 ![versions](https://img.shields.io/badge/python-3.11+-blue)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
@@ -8,9 +9,6 @@ Get package distribution information from installed distributions.
 This project exposes a simple CLI and Python function to inspect package distribution information.
 
 It returns distribution information for installed packages, and reports a clear error for packages that are not installed. It also rejects standard-library and builtin modules, which do not expose package distribution information.:
-
-## Requirements
-- pydantic = "^2.13.4"
 
 ## Installation
 
