@@ -37,7 +37,7 @@ pre-commit = "^4.5.1"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "--cov=get_dist_info --cov-report=json:coverage_state.json"
+addopts = "--cov --cov-report=term-missing"
 
 [tool.coverage.run]
 source = ["src"]
